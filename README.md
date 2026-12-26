@@ -1,4 +1,7 @@
-![Welcome to ALivingFridge. A ringed planet floats out of an open fridge.](assets/home.gif)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/ALivingFridge/ALivingFridge/main/assets/home.gif">
+  <img width="1040" alt="Welcome to ALivingFridge. A ringed planet floats out of an open fridge." src="https://raw.githubusercontent.com/ALivingFridge/ALivingFridge/main/assets/cover.png">
+</picture>
 
 Hi, I'm a master's student at **Tsinghua University**. I study AI safety across languages and build tools to check whether AI agents finish the jobs we give them.
 
